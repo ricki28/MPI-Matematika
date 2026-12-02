@@ -1,0 +1,6 @@
+{
+  "name": "MPI Matematika Kelas 5: Bilangan Cacah sampai 100.000",
+  "description": "Media Pembelajaran Interaktif (MPI) Kurikulum Merdeka Matematika Kelas 5 SD Fase C: Membaca, menulis, membandingkan, dan mengurutkan bilangan cacah hingga 100.000 dengan simulasi interaktif, asesmen diagnostik, dan ZEP Quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
